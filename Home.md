@@ -13,9 +13,9 @@ Might be misleading, GitDeploy uses Flynn as the underlying PaaS, but we could a
 **Proposal**
 Our three core principles are:
 
-1. Gitdeploy provides a hassle free way to test and run cloud applications.
-2. Gitdeploy solves complex cloud configuration management on the fly.
-3. Gitdeploy manages time bounded *deployment*.
+1. Gitdeploy is a **hassle free** way to test and run cloud applications.
+2. Gitdeploy provides **automation** for complex cloud configuration.
+3. Gitdeploy is **time bounded** deployment.
 
 We could also replace number 2 and make it:
 "Gitdeploy makes the cloud accessible for developers."
