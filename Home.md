@@ -8,25 +8,36 @@ Gitdeploy's aims to make cloud computing easier for every developer and product 
 ## Product Description
 Gitdeploy is a software system that takes a Git repository and provisions the app into a time bounded cloud environment. Using a <NAME>.YML configuration, GitDeploy sets up the resources required to execute an application. The runtime environment is time bounded meaning that an application only exists for a limited amount of time as set by the creator. The maximum time limit is 59 minutes.  There are certain limits placed on resources for the free version.  In the paid cloud version, the creator can use the available cloud resources. At present Gitdeploy only supports the Postgres DB.  Gitdeploy aims to make not only the provisioning but also the runtime analysis more transparent.  The GitDeploy Dashboard provides information about the app and stores the data in a log file for further downstream analysis.  The collective log information from all apps is stored in GitDeploy, after being made anonymous, provided to interested parties via a REST API for further analysis and product improvements.
 
-GitDeploy works with Heroku, Microsoft Azure, Amazon Web Services, Cloud Foundry, Flynn, Docker, and other leading cloud platforms
+GitDeploy works with Heroku, Microsoft Azure, Amazon Web Services, Cloud Foundry, Flynn, Docker, and other leading cloud platforms.
 
 ## How it Works
 Step 1 - Add GitDeploy to a Git Repository
+**Step 1 - Create a badge for your Git Repository**
+![Add GitDeploy to a Git Repository](http://i.imgur.com/fuVaSP6.png)
+
+**Step 2 - Copy the Markdown Code**
+![Step 2 - Copy the markdown code](http://i.imgur.com/lDjM4yI.png)
+
+**Step 3 - Add the Badge to your README.md**
+![Step 3 - Add the badge to your README.md](http://i.imgur.com/RuLVGCJ.png)
+
+Step 4 - Create Configuration
+![Step 4 - Create Configuration] - http://i.imgur.com/SK9Tdwn.png
+
+Step 5 - Press the green "GitDeploy" Button
+![Step 5 - Create Configuration](http://i.imgur.com/ng7oPBm.png)
+
+Step 6 - Define the GitDeploy Runtime Parameters
+*Step 6 - Wait for GitDeploy to Install your App in the Cloud*
+![Step 6 - Wait for GitDeploy to Install your App in the Cloud](http://i.imgur.com/3pyAITy.png)
 <insert jpg>
 
-Step 2 - Create Configuration
-<insert jpg>
+Step 7 - Open the GitDeploy Dashboard
+*Step 7 - The GitDeploy Dashboard opens automatically*
+![Step 7 - The GitDeploy Dashboard opens automatically](http://i.imgur.com/72mXpEY.png)
 
-Step 3 - Press the green "GitDeploy" Button
-<insert jpg>
-
-Step 4 - Define the GitDeploy Runtime Parameters
-<insert jpg>
-
-Step 5 - Open the GitDeploy Dashboard
-<insert jpg>
-
-Step 6 - Finish
+Final Step - Your App is now live!
+![Final Step - Your App is now live!](http://i.imgur.com/NuGRaSB.png)
 
 
 ## Open Source
