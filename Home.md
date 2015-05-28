@@ -10,6 +10,16 @@ Gitdeploy is a software system that takes a Git repository and provisions the ap
 
 Might be misleading, GitDeploy uses Flynn as the underlying PaaS, but we could aim to support more PaaS software. What you probably meant is, that Apps that run on GitDeploy are automatically cloud-ready and run on each of the above services.
 
+**Proposal**
+Our three core principles are:
+
+1. Gitdeploy provides a hassle free way to test and run cloud applications.
+2. Gitdeploy solves complex cloud configuration management on the fly.
+3. Gitdeploy manages time bounded *deployment*.
+
+We could also replace number 2 and make it:
+"Gitdeploy makes the cloud accessible for developers."
+
 
 ## How it Works
 **Step 1 - Create a badge for your Git Repository**
