@@ -44,4 +44,4 @@ Final Step - Your App is now live!
 Gitdeploy is an Open Source software product [available on GitHub](https://github.com/ory-am/gitdeploy). The software is free and does not involve any proprietary software. GitDeploy uses Flynn, an Open Source Micro PAAS, to set up the runtime environment. The Gitdeploy time bounded cloud environment uses Docker, an Open Source Linux container technology, as part of the solution. GitDeploy provisions to AWS as the main cloud platform.
 
 ## About
-GitDeploy was started by [Aeneas Rekkas](https://aeneas.io), a computer science student and founder of Ory, a software company based in Munich, Germany [https://www.ory.am](www.ory.am). He is the lead developer in the [https://www.serlo.org](www.serlo.org) digital learning platform.
+GitDeploy was started by [Aeneas Rekkas](https://aeneas.io), a computer science student and founder of Ory, a software company based in Munich, Germany [www.ory.am](https://www.ory.am). He is the lead developer in the [www.serlo.org](https://www.serlo.org) digital learning platform.
