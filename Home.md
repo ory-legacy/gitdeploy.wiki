@@ -6,12 +6,14 @@
   * Don't break anything
   * Unlimited deployments
   * Consumers pay (?)
+  * Meta-cloud for devs
 * What features does GitDeploy support?
   * Setting up databases
   * Setting up environment
   * Modify buildpacks
   * Deploy docker images
   * Select branches, tags, commits
+  * **Run everywhere**
 
 
 # GitDeploy One Pager
