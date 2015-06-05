@@ -1,23 +1,3 @@
-**TODO**
-
-* How is GitDeploy different from Heroku?
-  * Run stateful apps
-  * Time-bound and by the minute
-  * Don't break anything
-  * Unlimited deployments
-  * Consumers pay (?)
-  * Meta-cloud for devs
-  * Deploy from mobile!
-* What features does GitDeploy support?
-  * Setting up databases
-  * Setting up environment
-  * Modify buildpacks
-  * Deploy docker images
-  * Select branches, tags, commits
-  * **Run everywhere**
-  * Deploy from mobile!
-
-
 # GitDeploy One Pager
 
 ## Background
@@ -69,3 +49,22 @@ Gitdeploy is an Open Source software product [available on GitHub](https://githu
 
 ## About
 GitDeploy was started by [Aeneas Rekkas](https://aeneas.io), a computer science student and founder of Ory, a software company based in Munich, Germany [www.ory.am](https://www.ory.am). He is the lead developer in the [www.serlo.org](https://www.serlo.org) digital learning platform.
+
+## TODO
+
+* How is GitDeploy different from Heroku?
+  * Run stateful apps
+  * Time-bound and by the minute
+  * Don't break anything
+  * Unlimited deployments
+  * Consumers pay (?)
+  * Meta-cloud for devs
+  * Deploy from mobile!
+* What features does GitDeploy support?
+  * Setting up databases
+  * Setting up environment
+  * Modify buildpacks
+  * Deploy docker images
+  * Select branches, tags, commits
+  * **Run everywhere**
+  * Deploy from mobile!
