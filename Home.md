@@ -7,6 +7,7 @@
   * Unlimited deployments
   * Consumers pay (?)
   * Meta-cloud for devs
+  * Deploy from mobile!
 * What features does GitDeploy support?
   * Setting up databases
   * Setting up environment
@@ -14,6 +15,7 @@
   * Deploy docker images
   * Select branches, tags, commits
   * **Run everywhere**
+  * Deploy from mobile!
 
 
 # GitDeploy One Pager
