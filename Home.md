@@ -11,6 +11,7 @@
   * Setting up environment
   * Modify buildpacks
   * Deploy docker images
+  * Select branches, tags, commits
 
 
 # GitDeploy One Pager
